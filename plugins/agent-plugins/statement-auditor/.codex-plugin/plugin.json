@@ -1,0 +1,11 @@
+{
+  "name": "statement-auditor",
+  "version": "0.1.0",
+  "description": "Audits pre-generated LP statements before distribution",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "interface": { "displayName": "Statement Auditor", "shortDescription": "Statement audit workflow agent", "longDescription": "Audits pre-generated LP statements before distribution", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills"], "defaultPrompt": ["Use Statement Auditor for this workflow.", "Summarize what Statement Auditor can help me do.", "Run the relevant Statement Auditor skill."], "brandColor": "#1F6FEB" }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "fund-admin",
+  "version": "0.1.0",
+  "description": "Fund administration and finance ops: GL reconciliation, break tracing, accruals, roll-forwards, variance commentary, NAV tie-out",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "interface": { "displayName": "Fund Administration", "shortDescription": "Fund administration and finance ops", "longDescription": "Fund administration and finance ops: GL reconciliation, break tracing, accruals, roll-forwards, variance commentary, NAV tie-out", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills"], "defaultPrompt": ["Use Fund Administration for this workflow.", "Summarize what Fund Administration can help me do.", "Run the relevant Fund Administration skill."], "brandColor": "#1F6FEB" }
+}

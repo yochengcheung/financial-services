@@ -1,0 +1,13 @@
+{
+  "name": "spglobal",
+  "version": "1.0.1",
+  "description": "S&P Global - Financial data and analytics skills including company tearsheets, earnings previews, and transaction summaries",
+  "author": { "name": "Kensho Technologies", "email": "spglobal-agent-skills-maintainers@kensho.com" },
+  "homepage": "https://www.marketplace.spglobal.com/en/solutions/kensho-llm-ready-api-%28a156fe9f-5564-4f60-a624-95d8645dc98f%29",
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services", "sp-global", "capital-iq", "tearsheets", "earnings", "transactions", "excel"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": { "displayName": "S&P Global", "shortDescription": "S&P Global financial data and analytics", "longDescription": "S&P Global - Financial data and analytics skills including company tearsheets, earnings previews, and transaction summaries", "developerName": "Kensho Technologies", "category": "Finance", "capabilities": ["Skills", "MCP"], "defaultPrompt": ["Use S&P Global for this workflow.", "Summarize what S&P Global can help me do.", "Run the relevant S&P Global skill."], "brandColor": "#1F6FEB" }
+}

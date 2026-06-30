@@ -1,0 +1,11 @@
+{
+  "name": "month-end-closer",
+  "version": "0.1.0",
+  "description": "Accruals, roll-forwards, variance commentary",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "interface": { "displayName": "Month-End Closer", "shortDescription": "Month-end close workflow agent", "longDescription": "Accruals, roll-forwards, variance commentary", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills"], "defaultPrompt": ["Use Month-End Closer for this workflow.", "Summarize what Month-End Closer can help me do.", "Run the relevant Month-End Closer skill."], "brandColor": "#1F6FEB" }
+}

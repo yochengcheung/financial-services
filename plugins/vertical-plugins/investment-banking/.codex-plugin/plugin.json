@@ -1,0 +1,12 @@
+{
+  "name": "investment-banking",
+  "version": "0.2.1",
+  "description": "Investment banking productivity tools - client and market insights, deck creation, financial analysis, and transaction management",
+  "author": { "name": "Anthropic" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": { "displayName": "Investment Banking", "shortDescription": "Investment banking productivity tools", "longDescription": "Investment banking productivity tools - client and market insights, deck creation, financial analysis, and transaction management", "developerName": "Anthropic", "category": "Finance", "capabilities": ["Skills", "MCP"], "defaultPrompt": ["Use Investment Banking for this workflow.", "Summarize what Investment Banking can help me do.", "Run the relevant Investment Banking skill."], "brandColor": "#1F6FEB" }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "market-researcher",
+  "version": "0.1.1",
+  "description": "Sector or theme to industry overview, competitive landscape, peer comps, and ideas shortlist",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "interface": { "displayName": "Market Researcher", "shortDescription": "Market research workflow agent", "longDescription": "Sector or theme to industry overview, competitive landscape, peer comps, and ideas shortlist", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills"], "defaultPrompt": ["Use Market Researcher for this workflow.", "Summarize what Market Researcher can help me do.", "Run the relevant Market Researcher skill."], "brandColor": "#1F6FEB" }
+}

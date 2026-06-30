@@ -1,0 +1,11 @@
+{
+  "name": "equity-research",
+  "version": "0.1.2",
+  "description": "Equity research tools: earnings analysis, initiating coverage reports, and research workflows",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "interface": { "displayName": "Equity Research", "shortDescription": "Equity research workflows", "longDescription": "Equity research tools: earnings analysis, initiating coverage reports, and research workflows", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills"], "defaultPrompt": ["Use Equity Research for this workflow.", "Summarize what Equity Research can help me do.", "Run the relevant Equity Research skill."], "brandColor": "#1F6FEB" }
+}

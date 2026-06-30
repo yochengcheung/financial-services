@@ -1,0 +1,11 @@
+{
+  "name": "operations",
+  "version": "0.1.0",
+  "description": "Operational workflows: KYC document parsing and rules-grid evaluation",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "interface": { "displayName": "Operations", "shortDescription": "Operational workflows", "longDescription": "Operational workflows: KYC document parsing and rules-grid evaluation", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills"], "defaultPrompt": ["Use Operations for this workflow.", "Summarize what Operations can help me do.", "Run the relevant Operations skill."], "brandColor": "#1F6FEB" }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "earnings-reviewer",
+  "version": "0.1.1",
+  "description": "Earnings call and filings to model update to note draft",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "interface": { "displayName": "Earnings Reviewer", "shortDescription": "Earnings review workflow agent", "longDescription": "Earnings call and filings to model update to note draft", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills"], "defaultPrompt": ["Use Earnings Reviewer for this workflow.", "Summarize what Earnings Reviewer can help me do.", "Run the relevant Earnings Reviewer skill."], "brandColor": "#1F6FEB" }
+}

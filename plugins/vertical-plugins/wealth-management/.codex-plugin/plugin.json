@@ -1,0 +1,11 @@
+{
+  "name": "wealth-management",
+  "version": "0.1.2",
+  "description": "Wealth management and financial advisory tools: client reviews, financial planning, portfolio analysis, and client reporting",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "interface": { "displayName": "Wealth Management", "shortDescription": "Wealth management workflows", "longDescription": "Wealth management and financial advisory tools: client reviews, financial planning, portfolio analysis, and client reporting", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills"], "defaultPrompt": ["Use Wealth Management for this workflow.", "Summarize what Wealth Management can help me do.", "Run the relevant Wealth Management skill."], "brandColor": "#1F6FEB" }
+}

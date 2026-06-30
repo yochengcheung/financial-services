@@ -1,0 +1,12 @@
+{
+  "name": "lseg",
+  "version": "1.0.0",
+  "description": "Price bonds, analyze yield curves, evaluate FX carry trades, value options, and build macro dashboards using LSEG financial data and analytics.",
+  "author": { "name": "LSEG" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": { "displayName": "LSEG", "shortDescription": "LSEG financial data and analytics", "longDescription": "Price bonds, analyze yield curves, evaluate FX carry trades, value options, and build macro dashboards using LSEG financial data and analytics.", "developerName": "LSEG", "category": "Finance", "capabilities": ["Skills", "MCP"], "defaultPrompt": ["Use LSEG for this workflow.", "Summarize what LSEG can help me do.", "Run the relevant LSEG skill."], "brandColor": "#1F6FEB" }
+}

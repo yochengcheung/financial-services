@@ -1,0 +1,12 @@
+{
+  "name": "financial-analysis",
+  "version": "0.1.1",
+  "description": "Core financial modeling and analysis tools: DCF, comps, LBO, 3-statement models, competitive analysis, and deck QC",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": { "displayName": "Financial Analysis", "shortDescription": "Core financial modeling and analysis tools", "longDescription": "Core financial modeling and analysis tools: DCF, comps, LBO, 3-statement models, competitive analysis, and deck QC", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills", "MCP"], "defaultPrompt": ["Use Financial Analysis for this workflow.", "Summarize what Financial Analysis can help me do.", "Run the relevant Financial Analysis skill."], "brandColor": "#1F6FEB" }
+}

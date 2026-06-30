@@ -1,0 +1,11 @@
+{
+  "name": "kyc-screener",
+  "version": "0.1.0",
+  "description": "Parses onboarding docs, runs the rules engine, flags gaps",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "interface": { "displayName": "KYC Screener", "shortDescription": "KYC screening workflow agent", "longDescription": "Parses onboarding docs, runs the rules engine, flags gaps", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills"], "defaultPrompt": ["Use KYC Screener for this workflow.", "Summarize what KYC Screener can help me do.", "Run the relevant KYC Screener skill."], "brandColor": "#1F6FEB" }
+}

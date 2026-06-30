@@ -1,0 +1,12 @@
+{
+  "name": "private-equity",
+  "version": "0.1.2",
+  "description": "Private equity deal sourcing and workflow tools: company discovery, CRM integration, and founder outreach",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": { "displayName": "Private Equity", "shortDescription": "Private equity workflow tools", "longDescription": "Private equity deal sourcing and workflow tools: company discovery, CRM integration, and founder outreach", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills", "MCP"], "defaultPrompt": ["Use Private Equity for this workflow.", "Summarize what Private Equity can help me do.", "Run the relevant Private Equity skill."], "brandColor": "#1F6FEB" }
+}

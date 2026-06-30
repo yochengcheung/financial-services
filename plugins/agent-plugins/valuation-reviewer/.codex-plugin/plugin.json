@@ -1,0 +1,11 @@
+{
+  "name": "valuation-reviewer",
+  "version": "0.1.1",
+  "description": "Ingests GP packages, runs valuation template, stages LP reporting",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "interface": { "displayName": "Valuation Reviewer", "shortDescription": "Valuation review workflow agent", "longDescription": "Ingests GP packages, runs valuation template, stages LP reporting", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills"], "defaultPrompt": ["Use Valuation Reviewer for this workflow.", "Summarize what Valuation Reviewer can help me do.", "Run the relevant Valuation Reviewer skill."], "brandColor": "#1F6FEB" }
+}

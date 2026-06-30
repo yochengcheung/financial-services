@@ -1,0 +1,11 @@
+{
+  "name": "model-builder",
+  "version": "0.1.0",
+  "description": "DCF, LBO, 3-statement, comps - live in Excel",
+  "author": { "name": "Anthropic FSI" },
+  "repository": "https://github.com/yochengcheung/financial-services",
+  "license": "Apache-2.0",
+  "keywords": ["codex", "finance", "financial-services"],
+  "skills": "./skills/",
+  "interface": { "displayName": "Model Builder", "shortDescription": "Financial model builder workflow agent", "longDescription": "DCF, LBO, 3-statement, comps - live in Excel", "developerName": "Anthropic FSI", "category": "Finance", "capabilities": ["Skills"], "defaultPrompt": ["Use Model Builder for this workflow.", "Summarize what Model Builder can help me do.", "Run the relevant Model Builder skill."], "brandColor": "#1F6FEB" }
+}
