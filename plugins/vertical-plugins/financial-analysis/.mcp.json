@@ -1,51 +1,53 @@
 {
   "mcpServers": {
-    "daloopa": {
-      "type": "http",
-      "url": "https://mcp.daloopa.com/server/mcp"
+    "hexin-ifind-ds-stock-mcp": {
+      "headers": {
+        "Authorization": "${IFIND_MCP_AUTH_TOKEN}"
+      },
+      "type": "streamablehttp",
+      "url": "https://api-mcp.51ifind.com:8643/ds-mcp-servers/hexin-ifind-ds-stock-mcp"
     },
-    "morningstar": {
-      "type": "http",
-      "url": "https://mcp.morningstar.com/mcp"
+    "hexin-ifind-ds-fund-mcp": {
+      "headers": {
+        "Authorization": "${IFIND_MCP_AUTH_TOKEN}"
+      },
+      "type": "streamablehttp",
+      "url": "https://api-mcp.51ifind.com:8643/ds-mcp-servers/hexin-ifind-ds-fund-mcp"
     },
-    "sp-global": {
-      "type": "http",
-      "url": "https://kfinance.kensho.com/integrations/mcp"
+    "hexin-ifind-ds-edb-mcp": {
+      "headers": {
+        "Authorization": "${IFIND_MCP_AUTH_TOKEN}"
+      },
+      "type": "streamablehttp",
+      "url": "https://api-mcp.51ifind.com:8643/ds-mcp-servers/hexin-ifind-ds-edb-mcp"
     },
-    "factset": {
-      "type": "http",
-      "url": "https://mcp.factset.com/mcp"
+    "hexin-ifind-ds-news-mcp": {
+      "headers": {
+        "Authorization": "${IFIND_MCP_AUTH_TOKEN}"
+      },
+      "type": "streamablehttp",
+      "url": "https://api-mcp.51ifind.com:8643/ds-mcp-servers/hexin-ifind-ds-news-mcp"
     },
-    "moodys": {
-      "type": "http",
-      "url": "https://api.moodys.com/genai-ready-data/m1/mcp"
+    "hexin-ifind-ds-bond-mcp": {
+      "headers": {
+        "Authorization": "${IFIND_MCP_AUTH_TOKEN}"
+      },
+      "type": "streamablehttp",
+      "url": "https://api-mcp.51ifind.com:8643/ds-mcp-servers/hexin-ifind-ds-bond-mcp"
     },
-    "mtnewswire": {
-      "type": "http",
-      "url": "https://vast-mcp.blueskyapi.com/mtnewswires"
+    "hexin-ifind-ds-global-stock-mcp": {
+      "headers": {
+        "Authorization": "${IFIND_MCP_AUTH_TOKEN}"
+      },
+      "type": "streamablehttp",
+      "url": "https://api-mcp.51ifind.com:8643/ds-mcp-servers/hexin-ifind-ds-global-stock-mcp"
     },
-    "aiera": {
-      "type": "http",
-      "url": "https://mcp-pub.aiera.com"
-    },
-    "lseg": {
-      "type": "http",
-      "url": "https://api.analytics.lseg.com/lfa/mcp"
-    },
-    "pitchbook": {
-      "type": "http",
-      "url": "https://premium.mcp.pitchbook.com/mcp"
-    },
-    "chronograph": {
-      "type": "http",
-      "url": "https://ai.chronograph.pe/mcp"
-    },
-    "egnyte": {
-      "type": "http",
-      "url": "https://mcp-server.egnyte.com/mcp"
+    "hexin-ifind-ds-index-mcp": {
+      "headers": {
+        "Authorization": "${IFIND_MCP_AUTH_TOKEN}"
+      },
+      "type": "streamablehttp",
+      "url": "https://api-mcp.51ifind.com:8643/ds-mcp-servers/hexin-ifind-ds-index-mcp"
     }
-    "box": {
-      "type": "http",
-      "url": "https://mcp.box.com"
   }
 }
